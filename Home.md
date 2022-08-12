@@ -2,10 +2,10 @@ Welcome to the cthulhu-linux wiki!
 
 Not much here yet, but eventually I'll be filling out these sections:
 
-* [Gameplay Documentation]
+* [[Gameplay Documentation]]
 
-* [Installation and Support]
+* [[Installation and Support]]
 
-* [Ticket Talk]
+* [[Ticket Talk]]
 
-* [Nefarious Plans for a Better Tomorrow]
+* [[Nefarious Plans for a Better Tomorrow]]
