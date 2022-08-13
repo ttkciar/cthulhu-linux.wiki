@@ -1,0 +1,1 @@
+It seems the game only works under Slackware at the moment.  I'll have more to say about installation (dependent packages, etc) when the game is working under some other distributions (at *least* Ubuntu and Fedora).
