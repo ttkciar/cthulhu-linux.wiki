@@ -8,7 +8,7 @@ Batches of new features will trigger a major version bump.  Batches of bugfixes 
 
 ## Near term:
 
-* Support more distributions.  Slackware seems to be the last distro with libtermcap and libcurses, so first step is to set up some Vagrant test environments for other distributions (Debian, Ubuntu, Fedora, Rocky, also FreeBSD and NetBSD) so I can make cthulhu jfw under libncurses, and fail over to doscrs if no recognizable curses library can be found.  My friend nNn says he'll file a ticket describing his build failure under Ubuntu.
+* Support more distributions.  Slackware seems to be the last distro with libtermcap and libcurses, so first step is to set up some Vagrant test environments for other distributions (Debian, Ubuntu, Fedora, Rocky, also FreeBSD and NetBSD) so I can make cthulhu jfw under libncurses, and fail over to doscrs if no recognizable curses library can be found.
 
 * Smarter build logic.  The 7.0 Makefile is laughable, and some sort of "configure" script is needed.  I despise autoconf, though, so will probably fake it with a script lovingly hand-crafted in /bin/sh or perl.  It also needs an "install" script to support multiuser (shared) environments and so the game's files don't have to live in "/var/tmp".
 
